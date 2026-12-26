@@ -306,7 +306,7 @@ export default function ConsultationPage() {
             <ol className="list-decimal list-inside space-y-4">
               <li>Fill the consultation booking form.</li>
               <li>Complete payment using UPI or PayPal.</li>
-              <li>We will contact you within 72 hours to schedule your call.</li>
+              <li>We will contact/mail you within 72 hours to schedule your call.</li>
               <li>Prepare your questions.</li>
               <li>You will receive your computer generated kundli within 5–7 days.</li>
             </ol>
