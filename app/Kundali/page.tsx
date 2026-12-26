@@ -134,7 +134,7 @@ export default function KundaliReportPage() {
 
       <HeroBackground
         title="ORDER YOUR KUNDALI & DETAILED ASTRO REPORT"
-        description="Get your personalized Computer generated Kundali / Horoscope chart with complete detailed dasha sequence and all yogas just for 300 rupees"
+        description="Get your personalized Computer generated Kundali / Horoscope chart with complete detailed dasha sequence and all yogas just for 300 rupees **PS.NOTE: COMPUTER GENERATED ONLY**"
       />
 
       <main className="container px-4 py-12 md:px-6 md:py-16">
@@ -276,7 +276,9 @@ export default function KundaliReportPage() {
             Personalized Online Kundali / Horoscope Report
           </h1>
           <p className="mb-2 text-xl font-medium text-purple-700 dark:text-purple-300">
-            Get Your Horoscope & Detailed Life Report
+            Get Your Horoscope & Detailed Life Report <br /> 
+            Please note: This is a software‑generated horoscope providing general interpretations only.
+            For personalized guidance, deeper analysis, and specific recommendations from our astrologer, kindly book a consultation separately.
           </p>
           <p className="mb-8 text-gray-700 dark:text-gray-300">
             Receive your computer-generated Kundali chart and a detailed PDF report of more than 100 pages covering all key aspects of life.
