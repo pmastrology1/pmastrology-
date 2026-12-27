@@ -217,7 +217,7 @@ export default function ConsultationPage() {
             </div>
           </div>
 
-          <h1 className="mb-4 text-3xl font-bold text-red-800 md:text-4xl">
+          <h1 className="mb-4 font-inter text-3xl font-bold tracking-normal text-red-800 md:text-4xl">
             30-45 MINUTES CONSULTATION VIA PHONE
           </h1>
 
@@ -235,7 +235,7 @@ export default function ConsultationPage() {
 
               <p className="mt-6 text-center font-medium">
                 30-45 Minutes Phone Consultation:{" "}
-                <span className="font-bold text-purple-700">INR 3900</span>
+                <span className="font-bold text-purple-700">INR 5043</span>
               </p>
 
               <div className="flex justify-center my-4">
@@ -255,7 +255,7 @@ export default function ConsultationPage() {
                 </a>
               </p>
 
-              <p className="text-center">WhatsApp / UPI: +91 978477424</p>
+              <p className="text-center">WhatsApp / UPI: +91 9784777424</p>
             </div>
 
             {/* INTERNATIONAL CLIENTS SECTION */}
@@ -269,7 +269,7 @@ export default function ConsultationPage() {
                 value={selectedAmount}
                 onChange={(e) => setSelectedAmount(e.target.value)}
               >
-                <option value="41.00">30-45 Minutes Consultation $41.00 USD</option>
+                <option value="57.00">30-45 Minutes Consultation $57.00 USD</option>
               </select>
 
               {/* NEW PAYPAL BUTTON WITH LINK */}
@@ -308,7 +308,6 @@ export default function ConsultationPage() {
               <li>Complete payment using UPI or PayPal.</li>
               <li>We will contact/mail you within 72 hours to schedule your call. *PS: The call may be scheduled for later days*</li>
               <li>Prepare your questions.</li>
-              <li>You will receive your computer generated kundli within 5–7 days.</li>
             </ol>
           </div>
 

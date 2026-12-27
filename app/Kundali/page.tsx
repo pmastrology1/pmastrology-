@@ -313,7 +313,7 @@ export default function KundaliReportPage() {
                   pmhoroscope@gmail.com
                 </a>
               </p>
-              <p className="text-center">contact / Whats app / UPI : +91 978477424 </p>
+              <p className="text-center">contact / Whats app / UPI : +91 9784777424 </p>
             </div>
 
             {/* International Clients (PayPal Link) */}
@@ -350,7 +350,7 @@ export default function KundaliReportPage() {
             <ol className="list-decimal list-inside space-y-4 text-gray-700 dark:text-gray-300">
               <li><strong>Fill Out the Form:</strong> Provide accurate birth details and email.</li>
               <li><strong>Complete Payment:</strong> Pay via PayPal or UPI to confirm your order.</li>
-              <li><strong>Report Preparation:</strong> Our astrologer will analyze your chart.</li>
+              <li><strong>Kundali generation:</strong> Softwear generated kundali will be prepared based on your birth details </li>
               <li><strong>Receive Your Report:</strong> You’ll receive a detailed PDF report via email within 5–7 days.</li>
             </ol>
           </div>

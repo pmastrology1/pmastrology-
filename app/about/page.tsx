@@ -11,7 +11,7 @@ export default function AboutPage() {
 
       <HeroBackground
         title="ABOUT US"
-        description="Learn more about {BRAND_NAME} and our mission to guide you through life's journey"
+        description={`Learn more about ${BRAND_NAME}  and our mission to guide you through life's journey`}
       />
 
       <main className="container px-4 py-12 md:px-6 md:py-16">

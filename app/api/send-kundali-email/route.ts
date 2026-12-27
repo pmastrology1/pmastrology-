@@ -13,7 +13,7 @@ export async function POST(request: Request) {
     const birthDate = formData.get("birthDate") as string
     const birthTime = formData.get("birthTime") as string
     const birthPlace = formData.get("birthPlace") as string
-    const questions = formData.get("questions") as string
+    const additionalNotes = formData.get("additionalNotes") as string
     const paymentScreenshot = formData.get("paymentScreenshot") as File | null
 
     // 2️⃣ Prepare email text
@@ -29,8 +29,8 @@ Birth Details:
 - Time: ${birthTime}
 - Place: ${birthPlace}
 
-Questions / Notes:
-${questions || "N/A"}
+Additional Notes:
+${additionalNotes || "N/A"}
     `
 
     // 3️⃣ Configure transporter
